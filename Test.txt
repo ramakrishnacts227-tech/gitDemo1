@@ -1,3 +1,4 @@
 "Hello Git" 
 add new line
 added 2nd line
+addes 3rd line
